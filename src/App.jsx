@@ -6,8 +6,9 @@ export default function App() {
   return (
     <Routes>
       <Route path="/" element={<TechvillePage />} />
+          <Route path="/brightminds" element={<BrightmindsPage />} />
       <Route path="/techville" element={<TechvillePage />} />
-      <Route path="/brightminds" element={<BrightmindsPage />} />
+  
     </Routes>
   )
 }
